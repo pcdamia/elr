@@ -1,0 +1,7 @@
+{
+  "name": "ELRApp",
+  "displayName": "ELR Podcast",
+  "ios": {
+    "bundleIdentifier": "com.zeemorriss.elrapp"
+  }
+}
